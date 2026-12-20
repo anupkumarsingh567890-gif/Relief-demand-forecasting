@@ -1,0 +1,5 @@
+# packages for the Streamlit app only (no PyTorch needed); for training see requirements-train.txt
+streamlit>=1.50,<2
+pandas>=2.2,<4
+numpy>=1.26,<3
+plotly>=5.24,<8

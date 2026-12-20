@@ -1,0 +1,140 @@
+PASS  columns: computed=32 report=32
+PASS  national rows: computed=4672 report=4672
+PASS  Flood rows: computed=2052 report=2052
+PASS  Heavy Rainfall rows: computed=2620 report=2620
+PASS  all verified: computed=True report=True
+PASS  districts: computed=77 report=77
+PASS  first date: computed='2016-05-01' report='2016-05-01'
+PASS  last date: computed='2025-10-30' report='2025-10-30'
+PASS  top flood districts: computed=['Jhapa', 'Morang', 'Sunsari'] report=['Jhapa', 'Morang', 'Sunsari']
+PASS  Jhapa/Morang/Sunsari Flood counts: computed=[120, 105, 80] report=[120, 105, 80]
+PASS  loss missing share %: computed=np.float64(66.5) report=66.5
+PASS  study incidents: computed=378 report=378
+PASS  study incidents by district: computed=[155, 121, 102] report=[155, 121, 102]
+PASS  Jhapa daily rows: computed=3592 report=3592
+PASS  Jhapa no -999: computed=0 report=0
+PASS  Jhapa rain range: computed=('2016-01-01', '2025-10-31') report=('2016-01-01', '2025-10-31')
+PASS  Morang daily rows: computed=3592 report=3592
+PASS  Morang no -999: computed=0 report=0
+PASS  Morang rain range: computed=('2016-01-01', '2025-10-31') report=('2016-01-01', '2025-10-31')
+PASS  Sunsari daily rows: computed=3592 report=3592
+PASS  Sunsari no -999: computed=0 report=0
+PASS  Sunsari rain range: computed=('2016-01-01', '2025-10-31') report=('2016-01-01', '2025-10-31')
+PASS  Jhapa coordinates in file header: computed=True report=True
+PASS  Morang coordinates in file header: computed=True report=True
+PASS  Sunsari coordinates in file header: computed=True report=True
+PASS  weeks per district: computed=495 report=495
+PASS  all incidents inside the grid: computed=378 report=378
+PASS  district-weeks: computed=1485 report=1485
+PASS  weeks with incident: computed=104 report=104
+PASS  % zero weeks: computed=np.float64(93.0) report=93.0
+PASS  % weeks with incident: computed=np.float64(7.0) report=7.0
+PASS  median incidents in active week: computed=1.0 report=1.0
+PASS  mean incidents in active week: computed=3.63 report=3.63
+PASS  max week: computed=(32, 'Morang', '2017-08-07') report=(32, 'Morang', '2017-08-07')
+PASS  top 5 weeks: computed=[('Morang', '2017-08-07', 32), ('Jhapa', '2024-09-23', 29), ('Jhapa', '2017-08-07', 23), ('Morang', '2019-07-08', 21), ('Jhapa', '2016-07-18', 19)] report=[('Morang', '2017-08-07', 32), ('Jhapa', '2024-09-23', 29), ('Jhapa', '2017-08-07', 23), ('Morang', '2019-07-08', 21), ('Jhapa', '2016-07-18', 19)]
+PASS  Jhapa rain week of 23 Sep 2024 (mm): computed=429 report=429
+PASS  Jhapa mean annual rain 2017-2024: computed=2280.0 report=2280
+PASS  Morang mean annual rain 2017-2024: computed=1612.0 report=1612
+PASS  Sunsari mean annual rain 2017-2024: computed=1600.0 report=1600
+PASS  incidents per year: computed=[76, 76, 9, 55, 15, 8, 12, 18, 66, 43] report=[76, 76, 9, 55, 15, 8, 12, 18, 66, 43]
+PASS  % Jun-Sep: computed=95.8 report=95.8
+PASS  % Jul / Aug / Sep / Jun: computed=[41.0, 24.3, 17.7, 12.7] report=[41.0, 24.3, 17.7, 12.7]
+PASS  no incidents Nov-Mar: computed=0 report=0
+PASS  weeks <25 mm with incident: computed=(4, 884) report=(4, 884)
+PASS  weeks >=300 mm with incident: computed=(9, 11) report=(9, 11)
+PASS  r same week: computed=np.float64(0.46) report=0.46
+PASS  r one week earlier: computed=np.float64(0.11) report=0.11
+PASS  r 2 weeks earlier <= 0.10: computed=np.True_ report=True
+PASS  r 3 weeks earlier <= 0.10: computed=np.True_ report=True
+PASS  r 4 weeks earlier <= 0.10: computed=np.True_ report=True
+PASS  house table: incidents: computed=[76, 76, 9, 55, 15, 8, 12, 18, 66, 43] report=[76, 76, 9, 55, 15, 8, 12, 18, 66, 43]
+PASS  house table: with houses: computed=[18, 29, 3, 22, 7, 2, 3, 1, 2, 0] report=[18, 29, 3, 22, 7, 2, 3, 1, 2, 0]
+PASS  house table: houses: computed=[212, 5522, 25, 2237, 16, 9, 3, 3, 2, 0] report=[212, 5522, 25, 2237, 16, 9, 3, 3, 2, 0]
+PASS  district-weeks with any house figure: computed=35 report=35
+PASS  houses 2017+2019 / total: computed=(7759, 8029) report=(7759, 8029)
+PASS  Jhapa 23 Sep 2024: incidents, houses: computed=(29, 0) report=(29, 0)
+PASS  wet years 55-76, dry years 8-18: computed=(55, 76, 8, 18) report=(55, 76, 8, 18)
+PASS  train: computed=(1020, 238, 56, '2016-06-27', '2022-12-26') report=(1020, 238, 56, '2016-06-27', '2022-12-26')
+PASS  val: computed=(156, 18, 5) report=(156, 18, 5)
+PASS  test: computed=(285, 109, 39, '2025-10-20') report=(285, 109, 39, '2025-10-20')
+PASS  samples total: computed=1461 report=1461
+PASS  incidents only used as history: computed=13 report=13
+PASS  365 forecast incidents: computed=365 report=365
+PASS  3 training weeks above 20 incidents: computed=3 report=3
+PASS  LSTM params B / A: computed=(6755, 6691) report=(6755, 6691)
+PASS  best epochs B: computed=[63, 67, 49, 70, 46] report=[63, 67, 49, 70, 46]
+PASS  best epochs A: computed=[96, 143, 184, 63, 89] report=[96, 143, 184, 63, 89]
+PASS  B Quantile LSTM pinball: computed=np.float64(0.0533) report=0.0533
+PASS  B Quantile LSTM pinball P90: computed=np.float64(0.0722) report=0.0722
+PASS  B Quantile LSTM sum P90: computed=104 report=104
+PASS  B Quantile LSTM AUC: computed=np.float64(0.899) report=0.899
+PASS  B Quantile LSTM flagged: computed=22 report=22
+PASS  B Quantile LSTM false alarms: computed=18 report=18
+PASS  B Quantile LSTM within P90: computed=38 report=38
+PASS  B Quantile gradient boosting pinball: computed=np.float64(0.0552) report=0.0552
+PASS  B Quantile gradient boosting pinball P90: computed=np.float64(0.0778) report=0.0778
+PASS  B Quantile gradient boosting sum P90: computed=170 report=170
+PASS  B Quantile gradient boosting AUC: computed=np.float64(0.77) report=0.77
+PASS  B Quantile gradient boosting flagged: computed=20 report=20
+PASS  B Quantile gradient boosting false alarms: computed=31 report=31
+PASS  B Quantile gradient boosting within P90: computed=41 report=41
+PASS  B Seasonal climatology pinball: computed=np.float64(0.0584) report=0.0584
+PASS  B Seasonal climatology pinball P90: computed=np.float64(0.0875) report=0.0875
+PASS  B Seasonal climatology sum P90: computed=134 report=134
+PASS  B Seasonal climatology AUC: computed=np.float64(0.726) report=0.726
+PASS  B Seasonal climatology flagged: computed=25 report=25
+PASS  B Seasonal climatology false alarms: computed=47 report=47
+PASS  B Seasonal climatology within P90: computed=32 report=32
+PASS  A Quantile gradient boosting pinball: computed=np.float64(0.058) report=0.058
+PASS  A Quantile gradient boosting AUC: computed=np.float64(0.733) report=0.733
+PASS  A Quantile gradient boosting flagged: computed=25 report=25
+PASS  A Quantile gradient boosting false alarms: computed=41 report=41
+PASS  A Quantile gradient boosting within P90: computed=33 report=33
+PASS  A Seasonal climatology pinball: computed=np.float64(0.0584) report=0.0584
+PASS  A Seasonal climatology AUC: computed=np.float64(0.726) report=0.726
+PASS  A Seasonal climatology flagged: computed=25 report=25
+PASS  A Seasonal climatology false alarms: computed=47 report=47
+PASS  A Seasonal climatology within P90: computed=32 report=32
+PASS  A Quantile LSTM pinball: computed=np.float64(0.0633) report=0.0633
+PASS  A Quantile LSTM AUC: computed=np.float64(0.793) report=0.793
+PASS  A Quantile LSTM flagged: computed=12 report=12
+PASS  A Quantile LSTM false alarms: computed=17 report=17
+PASS  A Quantile LSTM within P90: computed=21 report=21
+PASS  SVR AUC B / A: computed=(np.float64(0.714), np.float64(0.588)) report=(0.714, 0.588)
+PASS  LSTM B MAE P50 vs zero: computed=(np.float64(0.381), np.float64(0.382)) report=(0.381, 0.382)
+PASS  LSTM B coverage: computed=np.float64(91.6) report=91.6
+PASS  LSTM B weeks covered: computed=261 report=261
+PASS  val pinball LSTM A/B, GBM A/B, clim: computed=(np.float64(0.0139), np.float64(0.0151), np.float64(0.0165), np.float64(0.0195), np.float64(0.0173)) report=(0.0139, 0.0151, 0.0165, 0.0195, 0.0173)
+PASS  flood weeks inside P10-P90 (LSTM B): computed=15 report=15
+PASS  rounded P10 is 0 every week (LSTM B): computed=0 report=0
+PASS  Jhapa 23 Sep 2024 actual / P90 LSTM B: computed=(29, 3.4) report=(29, 3.4)
+PASS  Jhapa 23 Sep 2024 GBM B / clim P90: computed=(6.8, 0.0) report=(6.8, 0.0)
+PASS  Morang 23 Sep 2024 actual / P90: computed=(4, 2.0) report=(4, 2.0)
+PASS  29 Sep 2025 Jhapa/Morang actual: computed=(9, 10) report=(9, 10)
+PASS  29 Sep 2025 rain: computed=(119, 106) report=(119, 106)
+PASS  29 Sep 2025 P90: computed=(0.4, 0.7) report=(0.4, 0.7)
+PASS  Jhapa Jun-Jul 2024: flood weeks, min/max incidents: computed=(5, 1, 3) report=(5, 1, 3)
+PASS  Jhapa Jun-Jul 2024: weeks flagged by P90: computed=4 report=4
+PASS  Jhapa 10 Jun 2024 missed: actual, P90: computed=(2, 0.25) report=(2, 0.25)
+PASS  Jhapa P90 range 1.6-12.0 (weeks 17 Jun-8 Jul): computed=(np.float64(1.6), np.float64(12.0)) report=(1.6, 12.0)
+PASS  seed pinball range: computed=(0.0514, 0.0549) report=(0.0514, 0.0549)
+PASS  seed flagged range: computed=(17, 23) report=(17, 23)
+PASS  seed coverage range %: computed=(90.9, 91.9) report=(90.9, 91.9)
+PASS  worst seed still better than GBM B: computed=np.True_ report=True
+PASS  comparison file B Quantile LSTM: computed=('22 of 39', '18 of 246', '38 of 109') report=('22 of 39', '18 of 246', '38 of 109')
+PASS  comparison file B Quantile gradient boosting: computed=('20 of 39', '31 of 246', '41 of 109') report=('20 of 39', '31 of 246', '41 of 109')
+PASS  comparison file B Seasonal climatology: computed=('25 of 39', '47 of 246', '32 of 109') report=('25 of 39', '47 of 246', '32 of 109')
+PASS  comparison file A Quantile LSTM: computed=('12 of 39', '17 of 246', '21 of 109') report=('12 of 39', '17 of 246', '21 of 109')
+PASS  comparison file A Quantile gradient boosting: computed=('25 of 39', '41 of 246', '33 of 109') report=('25 of 39', '41 of 246', '33 of 109')
+PASS  SVR B flagged / quiet flagged: computed=('1 of 39', '0 of 246') report=('1 of 39', '0 of 246')
+PASS  SVR A flagged / quiet flagged: computed=('1 of 39', '1 of 246') report=('1 of 39', '1 of 246')
+PASS  SVR B max point forecast: computed=0.58 report=0.58
+PASS  SVR A max point forecast: computed=0.6 report=0.6
+PASS  SVR B RMSE lowest of all: computed=np.float64(1.983) report=1.983
+PASS  Q-GBM B P90 Jhapa 1 Jul 2024: computed=25.3 report=25.3
+PASS  Q-LSTM B P90 Jhapa 1 Jul 2024: computed=12.0 report=12.0
+PASS  SVR B Jhapa 1 Jul 2024: computed=0.3 report=0.3
+PASS  SVR B Jhapa 23 Sep 2024: computed=0.29 report=0.29
+
+ALL CHECKS PASSED

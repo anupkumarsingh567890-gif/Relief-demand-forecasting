@@ -1,0 +1,100 @@
+{
+  "national_rows": 4672,
+  "national_hazard_counts": {
+    "Heavy Rainfall": 2620,
+    "Flood": 2052
+  },
+  "national_districts": 77,
+  "national_date_min": "2016-05-01",
+  "national_date_max": "2025-10-30",
+  "national_top_flood_districts": {
+    "Jhapa": 120,
+    "Morang": 105,
+    "Sunsari": 80,
+    "Kathmandu": 67,
+    "Udayapur": 64
+  },
+  "national_loss_missing_share": 0.665,
+  "study_incidents": 378,
+  "study_incidents_by_district": {
+    "Jhapa": 155,
+    "Morang": 121,
+    "Sunsari": 102
+  },
+  "study_hazard_counts": {
+    "Flood": 305,
+    "Heavy Rainfall": 73
+  },
+  "panel_rows": 1485,
+  "panel_weeks_per_district": 495,
+  "panel_week_min": "2016-05-02",
+  "panel_week_max": "2025-10-20",
+  "share_weeks_zero_incidents": 0.93,
+  "weeks_with_incidents": 104,
+  "share_weeks_zero_houses": 0.9764,
+  "weeks_with_houses": 35,
+  "max_weekly_incidents": 32,
+  "top_incident_weeks": [
+    {
+      "district": "Morang",
+      "week": "2017-08-07",
+      "incidents": 32,
+      "rain_sum_mm": 208.2
+    },
+    {
+      "district": "Jhapa",
+      "week": "2024-09-23",
+      "incidents": 29,
+      "rain_sum_mm": 429.1
+    },
+    {
+      "district": "Jhapa",
+      "week": "2017-08-07",
+      "incidents": 23,
+      "rain_sum_mm": 357.0
+    },
+    {
+      "district": "Morang",
+      "week": "2019-07-08",
+      "incidents": 21,
+      "rain_sum_mm": 351.7
+    },
+    {
+      "district": "Jhapa",
+      "week": "2016-07-18",
+      "incidents": 19,
+      "rain_sum_mm": 214.8
+    }
+  ],
+  "nonzero_incident_week_median": 1.0,
+  "nonzero_incident_week_mean": 3.63,
+  "share_incidents_jun_sep": 0.9577,
+  "lag_correlation": [
+    {
+      "lag_weeks": 0,
+      "pearson_r": 0.462
+    },
+    {
+      "lag_weeks": 1,
+      "pearson_r": 0.114
+    },
+    {
+      "lag_weeks": 2,
+      "pearson_r": 0.1
+    },
+    {
+      "lag_weeks": 3,
+      "pearson_r": 0.063
+    },
+    {
+      "lag_weeks": 4,
+      "pearson_r": 0.071
+    }
+  ],
+  "rain_annual_mean_mm": {
+    "Jhapa": 2280.0,
+    "Morang": 1612.0,
+    "Sunsari": 1600.0
+  },
+  "rain_annual_mean_note": "full calendar years 2017-2024 from the weekly panel"
+}

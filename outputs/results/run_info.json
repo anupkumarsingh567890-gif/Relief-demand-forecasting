@@ -1,0 +1,104 @@
+{
+  "split": {
+    "train": {
+      "samples": 1020,
+      "first_week": "2016-06-27",
+      "last_week": "2022-12-26",
+      "incidents": 238,
+      "weeks_with_incident": 56
+    },
+    "val": {
+      "samples": 156,
+      "first_week": "2023-01-02",
+      "last_week": "2023-12-25",
+      "incidents": 18,
+      "weeks_with_incident": 5
+    },
+    "test": {
+      "samples": 285,
+      "first_week": "2024-01-01",
+      "last_week": "2025-10-20",
+      "incidents": 109,
+      "weeks_with_incident": 39
+    }
+  },
+  "seq_len": 8,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "quantiles": [
+    0.1,
+    0.5,
+    0.9
+  ],
+  "hist_features": [
+    "rain_sum",
+    "rain_max",
+    "rain_4w",
+    "rh",
+    "t2m",
+    "log_incidents",
+    "woy_sin",
+    "woy_cos"
+  ],
+  "lstm_seed_spread_test": {
+    "A": {
+      "MAE_P50": {
+        "min": 0.3824986194912375,
+        "max": 0.38361432947618723
+      },
+      "pinball_log": {
+        "min": 0.06246963430528953,
+        "max": 0.06529932921612432
+      },
+      "coverage_P10_P90": {
+        "min": 0.8912280701754386,
+        "max": 0.9017543859649123
+      },
+      "detection_rate": {
+        "min": 0.2564102564102564,
+        "max": 0.3333333333333333
+      },
+      "best_epochs": [
+        96,
+        143,
+        184,
+        63,
+        89
+      ]
+    },
+    "B": {
+      "MAE_P50": {
+        "min": 0.3791585543153097,
+        "max": 0.3820877564535023
+      },
+      "pinball_log": {
+        "min": 0.05142675083746884,
+        "max": 0.054877689988457885
+      },
+      "coverage_P10_P90": {
+        "min": 0.9087719298245615,
+        "max": 0.9192982456140351
+      },
+      "detection_rate": {
+        "min": 0.4358974358974359,
+        "max": 0.5897435897435898
+      },
+      "best_epochs": [
+        63,
+        67,
+        49,
+        70,
+        46
+      ]
+    }
+  },
+  "n_params_lstm": {
+    "A": 6691,
+    "B": 6755
+  }
+}

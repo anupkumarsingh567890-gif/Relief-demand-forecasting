@@ -1,0 +1,9 @@
+setting,model,output,pinball_loss,pinball_loss_P90,AUC,flood_weeks_flagged,quiet_weeks_flagged,incidents_within_alert_level,sum_of_alert_level,MAE_P50,RMSE_P50
+B (with rain outlook),Quantile LSTM,P10 / P50 / P90,0.0533,0.0722,0.899,22 of 39,18 of 246,38 of 109,104,0.381,2.015
+B (with rain outlook),Quantile gradient boosting,P10 / P50 / P90,0.0552,0.0778,0.77,20 of 39,31 of 246,41 of 109,170,0.382,2.018
+B (with rain outlook),LSTM-SVR hybrid,point forecast,,,0.714,1 of 39,0 of 246,1 of 109,1,0.383,1.983
+B (with rain outlook),Seasonal climatology,P10 / P50 / P90,0.0584,0.0875,0.726,25 of 39,47 of 246,32 of 109,134,0.382,2.018
+A (history only),Quantile LSTM,P10 / P50 / P90,0.0633,0.1015,0.793,12 of 39,17 of 246,21 of 109,81,0.383,2.018
+A (history only),Quantile gradient boosting,P10 / P50 / P90,0.058,0.086,0.733,25 of 39,41 of 246,33 of 109,127,0.382,2.018
+A (history only),LSTM-SVR hybrid,point forecast,,,0.588,1 of 39,1 of 246,1 of 109,2,0.401,2.009
+A (history only),Seasonal climatology,P10 / P50 / P90,0.0584,0.0875,0.726,25 of 39,47 of 246,32 of 109,134,0.382,2.018
